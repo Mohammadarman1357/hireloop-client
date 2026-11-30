@@ -8,7 +8,6 @@ import {
     Briefcase,
     Envelope,
     Gear,
-    House,
     Magnifier,
     Person,
     CirclePlus,
@@ -16,6 +15,7 @@ import {
 import { Button, Drawer } from "@heroui/react";
 import Link from "next/link";
 import { useSession } from "@/lib/auth-client";
+import { MdDashboard } from "react-icons/md";
 
 export function DashboardSidebar() {
     const pathname = usePathname();
@@ -30,7 +30,7 @@ export function DashboardSidebar() {
     const userInitial = userName.charAt(0).toUpperCase();
 
     const navItems = [
-        { icon: House, href: "/dashboard/recruiter", label: "Dashboard" },
+        { icon: MdDashboard, href: "/dashboard/recruiter", label: "Dashboard" },
         { icon: Magnifier, href: "/dashboard/recruiter/jobs", label: "Manage Jobs" },
         { icon: CirclePlus, href: "/dashboard/recruiter/jobs/new", label: "Post A Job" },
         { icon: Briefcase, href: "/dashboard/recruiter/company", label: "My Company" },

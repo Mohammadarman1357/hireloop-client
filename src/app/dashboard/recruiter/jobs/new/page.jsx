@@ -360,7 +360,7 @@ export default function PostNewJobPage() {
                 });
                 e.target.reset();
                 setIsRemote(false);
-                // redirect("/dashboard/recruiter");
+                redirect("/dashboard/recruiter/jobs");
             }
 
 
